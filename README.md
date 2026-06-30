@@ -244,22 +244,27 @@ Generate investor-ready slides:
 ---
 
 # 📸 Application Screenshots
-
+<img width="1918" height="912" alt="Image" src="https://github.com/user-attachments/assets/ef42d150-6c4a-47c7-8b0b-5811e7dc6175" />
 ## Dashboard
 
-> Add Screenshot Here
+> <img width="1917" height="896" alt="Image" src="https://github.com/user-attachments/assets/05745714-a725-42ed-9390-dc2d8b63dcc7" />
 
 ## Business Canvas
 
 > Add Screenshot Here
+> <img width="1918" height="912" alt="Image" src="https://github.com/user-attachments/assets/6fc5f24b-4be7-4cc2-9dc9-01187b3edd91" />
 
 ## Branding Generator
 
 > Add Screenshot Here
+> <img width="1918" height="910" alt="Image" src="https://github.com/user-attachments/assets/15bb5c88-5d3b-45c1-b4c8-2acd8ea118ca" />
 
 ## Investor Pitch Deck
 
 > Add Screenshot Here
+> <img width="1913" height="901" alt="Image" src="https://github.com/user-attachments/assets/bdf892ff-adc7-405e-bbcb-a3b66bd20f0d" />
+<img width="1862" height="865" alt="Image" src="https://github.com/user-attachments/assets/d1488c88-19c4-4ce5-b60f-208eb0986811" />
+<img width="1915" height="870" alt="Image" src="https://github.com/user-attachments/assets/2424449a-febd-4da7-bdfc-b58b84ae607b" />
 
 ---
 
