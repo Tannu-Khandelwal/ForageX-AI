@@ -269,6 +269,7 @@ Generate investor-ready slides:
 ---
 
 # 🚀 Getting Started
+https://github.com/user-attachments/assets/75b45be0-094c-44df-85a3-b496b6986a99
 
 ### Clone Repository
 
